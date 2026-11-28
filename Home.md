@@ -13,6 +13,8 @@ A real venue sound system for Minecraft 1.20.1 (Fabric), built on Simple Voice C
 | [监听与内通](Monitoring-zh-CN) | 返听音箱、分频道的入耳监听、工作人员内通（中文） |
 | [Cabling](Cabling) | Cables, sockets, clips, snakes, outlets, walls |
 | [The mixing console](The-mixing-console) | Every knob, button and fader on the VS-12 and VS-24 |
+| [OSC remote control](OSC-remote-control) | Run the console from a tablet app or any OSC software, with feedback |
+| [OSC 遥控](OSC-zh-CN) | 用平板 App 或任何 OSC 软件控制调音台（中文） |
 | [Workbench](Workbench) | The desktop app: build and hear a system without Minecraft |
 | [Troubleshooting and FAQ](Troubleshooting) | No sound, refused cables, crashes |
 | [Building from source](Building) | Gradle, the self-test, the texture scripts |

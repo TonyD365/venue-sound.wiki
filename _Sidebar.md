@@ -9,6 +9,8 @@
 - [监听与内通](Monitoring-zh-CN)
 - [Cabling](Cabling)
 - [The mixing console](The-mixing-console)
+- [OSC remote control](OSC-remote-control)
+- [OSC 遥控](OSC-zh-CN)
 - [Workbench](Workbench)
 - [Troubleshooting and FAQ](Troubleshooting)
 - [Building from source](Building)
