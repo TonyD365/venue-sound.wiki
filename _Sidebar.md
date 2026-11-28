@@ -5,6 +5,8 @@
 - [Devices](Devices)
 - [Every item and block](Items)
 - [物品大全](Items-zh-CN)
+- [Monitoring and intercom](Monitoring-and-intercom)
+- [监听与内通](Monitoring-zh-CN)
 - [Cabling](Cabling)
 - [The mixing console](The-mixing-console)
 - [Workbench](Workbench)

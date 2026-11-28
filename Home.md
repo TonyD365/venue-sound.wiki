@@ -9,6 +9,8 @@ A real venue sound system for Minecraft 1.20.1 (Fabric), built on Simple Voice C
 | [Devices](Devices) | Every device, its controls and its sockets |
 | [Every item and block](Items) | Each item and block: recipe, placing, controls, sockets, hookups |
 | [物品大全](Items-zh-CN) | 每个物品和方块：配方、摆放、控件、接口、常见接法（中文） |
+| [Monitoring and intercom](Monitoring-and-intercom) | Floor wedges, in-ear monitors with channels, the crew intercom |
+| [监听与内通](Monitoring-zh-CN) | 返听音箱、分频道的入耳监听、工作人员内通（中文） |
 | [Cabling](Cabling) | Cables, sockets, clips, snakes, outlets, walls |
 | [The mixing console](The-mixing-console) | Every knob, button and fader on the VS-12 and VS-24 |
 | [Workbench](Workbench) | The desktop app: build and hear a system without Minecraft |
