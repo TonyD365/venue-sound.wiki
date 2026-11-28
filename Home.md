@@ -4,6 +4,8 @@ A real venue sound system for Minecraft 1.20.1 and 1.21.1 (Fabric), built on Sim
 
 | Page | What it covers |
 |---|---|
+| [Tutorial: your first concert](Tutorial) | Step by step: install, cable, sound check, wireless mic, monitors, iPad remote |
+| [教程：你的第一场演出](Tutorial-zh-CN) | 中文教程：安装、接线、试音、无线麦、返听、iPad 遥控 |
 | [Getting started](Getting-started) | Install, and a working mic-to-speakers system in five minutes |
 | [The signal chain](The-signal-chain) | How sound travels: sources, cables, console, rack, amplifier, speakers |
 | [Devices](Devices) | Every device, its controls and its sockets |
@@ -19,7 +21,7 @@ A real venue sound system for Minecraft 1.20.1 and 1.21.1 (Fabric), built on Sim
 | [Troubleshooting and FAQ](Troubleshooting) | No sound, refused cables, crashes |
 | [Building from source](Building) | Gradle, the self-test, the texture scripts |
 
-中文说明见仓库首页的 [README.zh-CN.md](https://github.com/TonyD365/venue-sound/blob/main/README.zh-CN.md)。
+中文说明见仓库首页的 [README.zh-CN.md](https://github.com/TonyD365/venue-sound/blob/main/README.zh-CN.md)。中文指南：[中文首页](https://github.com/TonyD365/venue-sound/blob/main/docs/guide/README.zh-CN.md)。
 
 ---
 

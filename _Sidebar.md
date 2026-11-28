@@ -1,5 +1,7 @@
 **[VenueSound wiki](Home)**
 
+- [Tutorial: your first concert](Tutorial)
+- [教程：你的第一场演出](Tutorial-zh-CN)
 - [Getting started](Getting-started)
 - [The signal chain](The-signal-chain)
 - [Devices](Devices)
