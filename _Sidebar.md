@@ -3,6 +3,8 @@
 - [Getting started](Getting-started)
 - [The signal chain](The-signal-chain)
 - [Devices](Devices)
+- [Every item and block](Items)
+- [物品大全](Items-zh-CN)
 - [Cabling](Cabling)
 - [The mixing console](The-mixing-console)
 - [Workbench](Workbench)

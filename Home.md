@@ -7,6 +7,8 @@ A real venue sound system for Minecraft 1.20.1 (Fabric), built on Simple Voice C
 | [Getting started](Getting-started) | Install, and a working mic-to-speakers system in five minutes |
 | [The signal chain](The-signal-chain) | How sound travels: sources, cables, console, rack, amplifier, speakers |
 | [Devices](Devices) | Every device, its controls and its sockets |
+| [Every item and block](Items) | Each item and block: recipe, placing, controls, sockets, hookups |
+| [物品大全](Items-zh-CN) | 每个物品和方块：配方、摆放、控件、接口、常见接法（中文） |
 | [Cabling](Cabling) | Cables, sockets, clips, snakes, outlets, walls |
 | [The mixing console](The-mixing-console) | Every knob, button and fader on the VS-12 and VS-24 |
 | [Workbench](Workbench) | The desktop app: build and hear a system without Minecraft |
