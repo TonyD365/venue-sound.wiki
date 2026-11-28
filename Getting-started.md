@@ -13,7 +13,7 @@ Everything is in the **VenueSound** creative tab, and every device has a craftin
 
 ## Your first system
 
-![The console in game](https://github.com/TonyD365/venue-sound/blob/main/docs/images/console.jpg)
+![The console in game](https://raw.githubusercontent.com/TonyD365/venue-sound/main/docs/images/console.jpg)
 
 1. Place a **Mixing Console VS-12** (it needs 3×2 free blocks in front of and to the right of you).
 2. Place a **Power Amplifier** and two **PA Speaker Cabinets** (one each side of the stage),

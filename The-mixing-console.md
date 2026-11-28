@@ -1,6 +1,6 @@
 # The mixing console
 
-![Close-up of the console](https://github.com/TonyD365/venue-sound/blob/main/docs/images/console-close.jpg)
+![Close-up of the console](https://raw.githubusercontent.com/TonyD365/venue-sound/main/docs/images/console-close.jpg)
 
 ## A channel strip (top to bottom)
 
@@ -25,7 +25,7 @@ All sockets are on the rear side, facing the stage, so cables don't hang in fron
 (VS-24: 1–16) and the stereo inputs behind each strip; MAIN L, MAIN R, AUX 1, AUX 2 behind the
 master section.
 
-![The console's rear sockets](https://github.com/TonyD365/venue-sound/blob/main/docs/images/console-rear.jpg)
+![The console's rear sockets](https://raw.githubusercontent.com/TonyD365/venue-sound/main/docs/images/console-rear.jpg)
 
 ## Using the controls
 
