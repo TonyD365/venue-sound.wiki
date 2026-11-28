@@ -217,6 +217,22 @@ compressor: plug condenser mics into the console directly, or through stage boxe
 - **Cable reel**: a long XLR cable.
 - **Adapters and extensions**: see [joining cables](#joining-cables-extensions-and-adapters).
 
+## Adventure mode
+
+Whether players in **adventure mode** may touch cables is up to the server, through a game rule:
+
+```
+/gamerule venuesoundAdventureCables true
+```
+
+| `venuesoundAdventureCables` | Adventure players can |
+|---|---|
+| `false` (default) | use the device panels (consoles, amplifiers, receivers...), but not lay, plug, unplug, drag, coil or label cables |
+| `true` | do everything with cables a survival player can, including laying new ones |
+
+Survival and creative players are not affected, and panels always work in adventure mode. Use the
+default to let visitors run a show without rewiring the venue.
+
 ---
 
 <sub>This page is copied from [`docs/guide`](https://github.com/TonyD365/venue-sound/tree/main/docs/guide) in the repository. To change it, edit the file there (a pull request is welcome); edits made only here would be overwritten by the next copy.</sub>
