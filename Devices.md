@@ -28,6 +28,8 @@ See [the mixing console](The-mixing-console).
 
 ## Rack
 
+![Equalizer, compressor and amplifier](https://raw.githubusercontent.com/TonyD365/venue-sound/main/docs/images/book-rack-run.jpg)
+
 | Device | Use |
 |---|---|
 | Power Amplifier | Power rocker and level knob on the front; IN A/B and OUT 1–4 on the back |
